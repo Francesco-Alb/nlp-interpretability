@@ -1,0 +1,29 @@
+
+
+# Core scientific computing
+numpy
+pandas
+scipy
+scikit-learn
+
+# Visualisation
+matplotlib
+seaborn
+
+# Deep learning and NLP
+transformers
+datasets
+evaluate
+accelerate
+safetensors
+
+# Interpretability
+captum
+shap
+
+# Utilities
+tqdm
+
+# Notebook environment
+jupyter
+ipykernel

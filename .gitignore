@@ -1,0 +1,23 @@
+# Folders
+.ignore/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environments
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and model artifacts
+data/*
+!data/.gitkeep
+
+# Generated outputs
+outputs/*
+!outputs/.gitkeep
+
+# Secrets
+.env
