@@ -21,3 +21,6 @@ outputs/*
 
 # Secrets
 .env
+
+# Drive sync
+desktop.ini
