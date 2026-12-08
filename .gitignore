@@ -23,4 +23,4 @@ outputs/*
 .env
 
 # Drive sync
-desktop.ini
+**/desktop.ini
